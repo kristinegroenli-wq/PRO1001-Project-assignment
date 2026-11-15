@@ -54,7 +54,7 @@ const error = document.getElementById("errormessage");
 
 
 
-
+//Checking if the overview element exists, if it does the code will run
 if (document.getElementById("overview")) {
 
   loading.style.display = "block";
@@ -163,7 +163,7 @@ if (document.getElementById("informationbox")) {
 
 document.getElementById("adenovirus").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  "Adenovirus is a respiratory disease that can cause disease in both humans and animals. It can cause soar trought, fever, and conjunctivitis. Source: NHI,2026" 
+  "Adenovirus is a respiratory disease that can cause disease in both humans and animals. It can cause sore throat, fever, and conjunctivitis. Source: NHI,2026" 
 });
 
 document.getElementById("bordtellapertussis").addEventListener("click", function(){
@@ -174,47 +174,47 @@ document.getElementById("bordtellapertussis").addEventListener("click", function
 
 document.getElementById("chlamydiapneumoniae").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  "Chlamydia pneumoniae is a bacterial infection that spreads trough respiratory droplet, and often give moderate cold symptoms. But it can develop to more severe infections like  "
+  "Chlamydia pneumoniae is a bacterial infection that spreads through respiratory droplets, and often give moderate cold symptoms. But it can develop to more severe infections like myocarditis or meningoencephalitis. Source: FHI,2026  "
 });  
  
 
 document.getElementById("influensavirusa").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "Influensa type A (also known as swine flu) spreads through respiratory droplets. Symptoms include fever, muscle pain, sore throat and headache. Can cause disease in both humans and animals. Source: FHI,2026 "
 });
 
 document.getElementById("influensavirusb").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "Influensa type B spreads through respiratory droplets, and symptoms include fever, muscle pain, sore throat and headache. Source: FHI,2026"
 });   
 
 document.getElementById("metapneumovirus").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "Metapneumovirus is closely related to RS-virus, and spreads through respiratory droplets. Symptoms include fever, cough and runny nose. Can cause severe illness like pneumonia in children and elderly people. Source: FHI,2026"
 }); 
 
 document.getElementById("mycoplasma").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "Mycoplasma pneumoniae spreads through respiratory droplets, and symptoms include long-lasting cough that gets worse in the night. About 3-10% develop pneumonia. Source: FHI,2026"
 }); 
 
 document.getElementById("parainfluensavirus").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "Parainfluensa spreads through respiratory droplets, and symptoms include mild cold symptoms, severe pneumonia and croup in children. Source: FHI,2026"
 }); 
 
 document.getElementById("sarscovid").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "SARS-CoV-2 (covid-19) spreads through respiratory droplets or aerorols in the air. Symptoms can range from nothing to severe ilness. Most commonly runny nose, cough, sore throat, fever and muscle pain. Source: FHI,2026"
 }); 
 
 document.getElementById("rhinovirus").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "Rhinovirus spreads through respiratory droplets or aerorols in the air. Symptoms include common cold symptoms and hoarseness. Usually no or low fever. Source: FHI,2026"
 }); 
 
 document.getElementById("rsvirus").addEventListener("click", function(){
   document.getElementById("informationbox").textContent = 
-  " Legg til tekst "
+  "RS-virus spreads through respiratory droplets. Upper airway symptoms are common, like cough and fever. In children under 1-2 years RS-virus can give symptoms like rapid breathing and fatigue. Source: FHI,2026"
 }); 
 }
