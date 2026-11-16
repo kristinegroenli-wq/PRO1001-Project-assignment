@@ -3,7 +3,7 @@
 body {
     /* uigradients.com, copied from the example in module 6 and adjusted */
     background: #0f0c29;  
-    background: -webkit-linear-gradient(to right, #24243e, #302b63, #0f0c29);;  
+    background: -webkit-linear-gradient(to right, #24243e, #302b63, #0f0c29);  
     background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
     background-repeat: no-repeat;
     min-height: 100vh;
@@ -123,7 +123,6 @@ form{
 }
 
 label{
-    color: #302b63;
     color: whitesmoke;
     font-size: 20px;
     margin-top: 15px; 
