@@ -162,8 +162,19 @@ form.addEventListener("submit", function(event){
 if (document.getElementById("informationbox")) {
 
 document.getElementById("adenovirus").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Adenovirus is a respiratory disease that can cause disease in both humans and animals. It can cause sore throat, fever, and conjunctivitis. Source: NHI,2026" 
+  document.getElementById("informationbox").innerHTML = 
+  `<h2>Adenovirus</h2> 
+    <p>A respiratory disease that can cause disease in both humans and animals</p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Sore throat</li>
+      <li>Fever</li>
+      <li>Conjunctivitis</li>
+    </ul> 
+    <p>Source: NHI,2026</p>
+     
+    `
+   
 });
 
 document.getElementById("bordtellapertussis").addEventListener("click", function(){
