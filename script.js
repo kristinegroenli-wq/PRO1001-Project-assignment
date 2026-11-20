@@ -178,54 +178,179 @@ document.getElementById("adenovirus").addEventListener("click", function(){
 });
 
 document.getElementById("bordtellapertussis").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Bordtella pertussis (also known as whooping cough) is highly contagious and spreads via respiratory droplets. It causes severe cough, and can last 2-3 months or more. The infection is dangerous for small children, and is therefore included in the child vaccination program. Source: FHI,2026  "
+  document.getElementById("informationbox").innerHTML = 
+  `<h2>Bordtella pertussis</h2> 
+    <p>Bordtella pertussis (also known as whooping cough) is highly contagious and spreads via respiratory droplets. Can last 2-3 months or more and can be
+    dangerous for small children. Is included in the child vaccination program</p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Severe cough</li>
+      <li>Cold-like symptoms</li>
+      
+    </ul> 
+    <p>Source: NHI,2026</p>
+     
+    `
+ 
 });
  
 
 document.getElementById("chlamydiapneumoniae").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Chlamydia pneumoniae is a bacterial infection that spreads through respiratory droplets, and often give moderate cold symptoms. But it can develop to more severe infections like myocarditis or meningoencephalitis. Source: FHI,2026  "
+  document.getElementById("informationbox").innerHTML = 
+   `<h2>Chlamydia Pneumoniae</h2> 
+    <p>Chlamydia pneumoniae is a bacterial infection that spreads through respiratory droplets. 
+    Can in some cases can develop to more severe infections like myocarditis or meningoencephalitis</p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Fever</li>
+      <li>Sore throat</li>
+      <li>Hoarseness</li>
+      
+    </ul> 
+    <p>Source: NHI,2026</p>
+     
+    `
 });  
  
 
 document.getElementById("influensavirusa").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Influensa type A (also known as swine flu) spreads through respiratory droplets. Symptoms include fever, muscle pain, sore throat and headache. Can cause disease in both humans and animals. Source: FHI,2026 "
+  document.getElementById("informationbox").innerHTML = 
+  `<h2>Influensavirus A</h2> 
+    <p>Influensa type A (also known as swine flu) spreads through respiratory droplets. Can cause disease in both humans and animals. </p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Fever</li>
+      <li>Sore throat</li>
+      <li>Muscle pain</li>
+      <li>Headache</li>
+      
+    </ul> 
+    <p>Source: NHI,2026</p>
+     
+    `
 });
 
 document.getElementById("influensavirusb").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Influensa type B spreads through respiratory droplets, and symptoms include fever, muscle pain, sore throat and headache. Source: FHI,2026"
+  document.getElementById("informationbox").innerHTML = 
+  `<h2>Influensavirus B</h2> 
+    <p>There are two main types of Influensa B, B-Victoria og B-Yamagata. They spread through respiratory droplets. </p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Fever</li>
+      <li>Sore throat</li>
+      <li>Muscle pain</li>
+      <li>Headache</li>
+      
+    </ul> 
+    <p>Source: NHI,2026</p>
+     
+    `
+  
 });   
 
 document.getElementById("metapneumovirus").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Metapneumovirus is closely related to RS-virus, and spreads through respiratory droplets. Symptoms include fever, cough and runny nose. Can cause severe illness like pneumonia in children and elderly people. Source: FHI,2026"
+  document.getElementById("informationbox").innerHTML = 
+   `<h2>Metapneumovirus</h2> 
+    <p>Metapneumovirus is closely related to RS-virus, and spreads through respiratory droplets. 
+    Can cause severe illness like pneumonia in children and elderly people. </p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Runny nose</li>
+      <li>Fever</li>
+      <li>Cough</li>
+      
+      
+    </ul> 
+    <p>Source: NHI,2026</p>
+     
+    `
 }); 
 
 document.getElementById("mycoplasma").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Mycoplasma pneumoniae spreads through respiratory droplets, and symptoms include long-lasting cough that gets worse in the night. About 3-10% develop pneumonia. Source: FHI,2026"
+  document.getElementById("informationbox").innerHTML = 
+  `<h2>Mycoplasma</h2> 
+    <p> A total of 16 Mycoplasma pneumoniae bacteria exists in humans. They spread through respiratory droplets and about 3-10% with symptoms develop pneumonia. </p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Long-lasting cough that gets worse in the night</li>
+      <li>Fever</li>
+      <li>Sore throat</li>
+      <li>Headache</li>
+      
+      
+    </ul> 
+    <p>Source: NHI,2026</p>
+     
+    `
+  
 }); 
 
 document.getElementById("parainfluensavirus").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Parainfluensa spreads through respiratory droplets, and symptoms include mild cold symptoms, severe pneumonia and croup in children. Source: FHI,2026"
+  document.getElementById("informationbox").innerHTML = 
+  `<h2>Parainfluensa</h2> 
+    <p> Parainfluensa spreads through respiratory droplets, and can cause croup in small children.</p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Mild cold symptoms</li>
+      <li>Fever</li>
+    </ul>
+    <p>Source: NHI,2026</p>
+     
+    `
+  
 }); 
 
 document.getElementById("sarscovid").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "SARS-CoV-2 (covid-19) spreads through respiratory droplets or aerorols in the air. Symptoms can range from nothing to severe ilness. Most commonly runny nose, cough, sore throat, fever and muscle pain. Source: FHI,2026"
+  document.getElementById("informationbox").innerHTML = 
+   `<h2>SARS-CoV-2</h2> 
+    <p> SARS-CoV-2 (covid-19) spreads through respiratory droplets or aerorols in the air.</p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Can range from nothing to severe ilness</li>
+      <li>Fever</li>
+      <li>Sore throat</li>
+      <li>Runny nose</li>
+      <li>Cough</li>
+
+    </ul>
+    <p>Source: NHI,2026</p>
+     
+    `
 }); 
 
 document.getElementById("rhinovirus").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "Rhinovirus spreads through respiratory droplets or aerorols in the air. Symptoms include common cold symptoms and hoarseness. Usually no or low fever. Source: FHI,2026"
+  document.getElementById("informationbox").innerHTML = 
+   `<h2>Rhinovirus</h2> 
+    <p> Rhinovirus spreads through respiratory droplets or aerorols in the air.</p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Hoarseness</li>
+      <li>Fever</li>
+      <li>Sore throat</li>
+      <li>Runny nose</li>
+      <li>Cough</li>
+
+    </ul>
+    <p>Source: NHI,2026</p>
+     
+    `
 }); 
 
 document.getElementById("rsvirus").addEventListener("click", function(){
-  document.getElementById("informationbox").textContent = 
-  "RS-virus spreads through respiratory droplets. Upper airway symptoms are common, like cough and fever. In children under 1-2 years RS-virus can give symptoms like rapid breathing and fatigue. Source: FHI,2026"
+  document.getElementById("informationbox").innerHTML = 
+  `<h2>RS-virus</h2> 
+    <p> RS-virus spreads through respiratory droplets.</p>
+    <h3>Symptoms</h3>
+    <ul>
+      <li>Hoarseness</li>
+      <li>Fever</li>
+      <li>Rapid breathing in children</li>
+      <li>Fatigue</li>
+
+    </ul>
+    <p>Source: NHI,2026</p>
+     
+    `
+  
 }); 
 }
